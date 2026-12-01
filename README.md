@@ -1,41 +1,42 @@
 # Quantum AI Radar
 
-![trends](https://img.shields.io/badge/trends-17-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-12-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-26-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--11--30-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-17-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-25-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--01-2f9e44?style=flat-square)
 
 Autonomous radar tracking the quantum-computing research frontier and its intersection with AI — quantum machine learning, enabling hardware and error correction, and the classical-quantum boundary — for quantum-computing researchers. Generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-11-30):**
-- [Agentic AI lab automation](TRENDS.md#id-trend-013-agentic-ai-directly-operating-quantum-hardware-and-lab-infrastructure-end-to-end) gained a new independent group: an LLM agent autonomously ran [calibration/maintenance on a real neutral-atom processor](https://arxiv.org/abs/2611.36787) for 90 days and 850+ engagements.
-- [Quantum-advantage frontier](TRENDS.md#id-trend-011-quantum-advantage-frontier-provable-learning-separations-and-honest-quantum-classical-crossovers) added a fresh separation proof, [AC0 ⊄ BQAC0/qpoly](https://arxiv.org/abs/2611.34803); [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design), [QML trainability](TRENDS.md#id-trend-004-qml-trainability-barren-plateaus-and-noise-robustness-theory) and [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) each swapped in a fresh independent group too.
-- Queue grew to 26: dropped 2 weak items, added a peer-reviewed [barren-plateau-mitigation AdaBoost classifier](https://doi.org/10.1088/2058-9565/aeb8f1) and a dual-group [beyond-break-even bosonic QEC](https://arxiv.org/abs/2509.22191) milestone among others.
-- Study shelf's newest picks: the 90-day agentic-calibration deployment above and the AC0/BQAC0 separation proof.
+**Since last scan (2026-12-01):**
+- [LLM/agentic quantum reasoning](TRENDS.md#id-trend-009-llmagentic-ai-reasoning-about-quantum-circuits-algorithms-and-proofs) landed its most consequential item yet: an internal Claude model's Lean-verified [quasi-polynomial quantum lattice-algorithm result](https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf), independently confirmed as not threatening current post-quantum standards.
+- [QML generalization theory](TRENDS.md#id-trend-007-qml-generalization-theory-bounds-phenomenology-and-the-reference-structure-requirement) moved to dormant (21 days quiet, empty probe); six trends swapped in a fresh independent group — [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design), [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning), [Neural Quantum States](TRENDS.md#id-trend-005-neural-quantum-states-classical-neural-network-ansätze-for-quantum-many-body-wavefunctions), [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations), [Quantum reservoir computing](TRENDS.md#id-trend-008-quantum-reservoir-computing-fixed-quantum-dynamics-as-a-trainable-readout-feature-map) and [AI-for-quantum (circuit synthesis)](TRENDS.md#id-trend-012-ai-for-quantum-circuit-synthesis-leg-generativetransformer-models-that-directly-synthesize-quantum-circuits).
+- Queue held near 25: 1 promotion, 4 drops, 3 adds — including a [PsiQuantum RL active-space-selection method](TRENDS.md#observation_queue) surfaced by this month's vendor-blog backlog sweep.
+- Study shelf's newest pick: the Anthropic lattice-algorithm result above.
 
 ## Trends
 
-🌱 0 · 📈 5 · 🚀 12 · 🌊 0 · 🏔 0 · 📉 0 · 💤 0
+🌱 0 · 📈 5 · 🚀 11 · 🌊 0 · 🏔 0 · 📉 0 · 💤 1
 
 | trend | stage | latest signal |
 |-------|-------|---------------|
-| [Practical QEC tooling](TRENDS.md#id-trend-001-practical-qec-tooling-near-term-error-detection-and-the-path-to-ftqc) | 🚀 accelerating | [2026-11-25](https://arxiv.org/abs/2611.34891) |
+| [LLM/agentic quantum reasoning](TRENDS.md#id-trend-009-llmagentic-ai-reasoning-about-quantum-circuits-algorithms-and-proofs) | 🚀 accelerating | [2026-11-30](https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) |
+| [AI-for-quantum (circuit synthesis)](TRENDS.md#id-trend-012-ai-for-quantum-circuit-synthesis-leg-generativetransformer-models-that-directly-synthesize-quantum-circuits) | 🚀 accelerating | [2026-11-29](https://arxiv.org/abs/2611.39879) |
+| [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design) | 🚀 accelerating | [2026-11-28](https://arxiv.org/abs/2611.38575) |
+| [Quantum reservoir computing](TRENDS.md#id-trend-008-quantum-reservoir-computing-fixed-quantum-dynamics-as-a-trainable-readout-feature-map) | 🚀 accelerating | [2026-11-28](https://arxiv.org/abs/2611.38598) |
 | [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) | 🚀 accelerating | [2026-11-25](https://arxiv.org/abs/2611.34889) |
-| [Quantum-advantage frontier](TRENDS.md#id-trend-011-quantum-advantage-frontier-provable-learning-separations-and-honest-quantum-classical-crossovers) | 🚀 accelerating | [2026-11-25](https://arxiv.org/abs/2611.34474) |
-| [LLM/agentic quantum reasoning](TRENDS.md#id-trend-009-llmagentic-ai-reasoning-about-quantum-circuits-algorithms-and-proofs) | 🚀 accelerating | [2026-11-24](https://arxiv.org/abs/2611.33509) |
+| [Quantum-advantage frontier](TRENDS.md#id-trend-011-quantum-advantage-frontier-provable-learning-separations-and-honest-quantum-classical-crossovers) | 🚀 accelerating | [2026-11-25](https://arxiv.org/abs/2611.34803) |
+| [Practical QEC tooling](TRENDS.md#id-trend-001-practical-qec-tooling-near-term-error-detection-and-the-path-to-ftqc) | 🚀 accelerating | [2026-11-25](https://arxiv.org/abs/2611.34891) |
 | [QML trainability](TRENDS.md#id-trend-004-qml-trainability-barren-plateaus-and-noise-robustness-theory) | 🚀 accelerating | [2026-11-23](https://doi.org/10.1088/2058-9565/aebe5d) |
-| [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design) | 🚀 accelerating | [2026-11-23](https://arxiv.org/abs/2611.27140) |
-| [Quantum reservoir computing](TRENDS.md#id-trend-008-quantum-reservoir-computing-fixed-quantum-dynamics-as-a-trainable-readout-feature-map) | 🚀 accelerating | [2026-11-19](https://arxiv.org/abs/2611.26215) |
 | [Hamiltonian-parameter learning](TRENDS.md#id-trend-014-learning-hamiltonian-and-dissipative-rate-parameters-of-quantum-systems-from-data) | 🚀 accelerating | [2026-11-19](https://arxiv.org/abs/2611.27871) |
 | [Quantum kernels & feature maps](TRENDS.md#id-trend-015-quantum-kernels--feature-maps-expressivity-encoding-budgets-and-application-scale-benchmarking) | 🚀 accelerating | [2026-11-18](https://arxiv.org/abs/2611.25048) |
-| [AI-for-quantum (circuit synthesis)](TRENDS.md#id-trend-012-ai-for-quantum-circuit-synthesis-leg-generativetransformer-models-that-directly-synthesize-quantum-circuits) | 🚀 accelerating | [2026-11-13](https://arxiv.org/abs/2611.18504) |
 | [Quantum transformers and attention](TRENDS.md#id-trend-016-quantum-transformers-and-attention-pqc-based-attention-mechanisms-for-sequence-and-signal-processing) | 🚀 accelerating | [2026-11-12](https://arxiv.org/abs/2611.15250) |
-| [QML generalization theory](TRENDS.md#id-trend-007-qml-generalization-theory-bounds-phenomenology-and-the-reference-structure-requirement) | 🚀 accelerating | [2026-11-10](https://arxiv.org/abs/2611.13103) |
+| [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning) | 📈 emerging | [2026-11-27](https://arxiv.org/abs/2611.37899) |
 | [Agentic AI lab automation](TRENDS.md#id-trend-013-agentic-ai-directly-operating-quantum-hardware-and-lab-infrastructure-end-to-end) | 📈 emerging | [2026-11-27](https://arxiv.org/abs/2611.36787) |
 | [Neural Quantum States](TRENDS.md#id-trend-005-neural-quantum-states-classical-neural-network-ansätze-for-quantum-many-body-wavefunctions) | 📈 emerging | [2026-11-25](https://arxiv.org/abs/2611.34636) |
-| [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning) | 📈 emerging | [2026-11-19](https://arxiv.org/abs/2611.26577) |
 | [QML/QEC security](TRENDS.md#id-trend-017-qmlqec-security-adversarial-attacks-on-and-defenses-for-quantum-classical-ml-components) | 📈 emerging | [2026-11-13](https://arxiv.org/abs/2611.16372) |
 | [SQD extensions](TRENDS.md#id-trend-018-sample-based-quantum-diagonalization-sqd-extending-a-hybrid-sampling-diagonalization-technique-beyond-its-chemistry-origins) | 📈 emerging | [2026-11-11](https://arxiv.org/abs/2611.16080) |
+| [QML generalization theory](TRENDS.md#id-trend-007-qml-generalization-theory-bounds-phenomenology-and-the-reference-structure-requirement) | 💤 dormant | [2026-11-10](https://arxiv.org/abs/2611.13103) |
 
 ## Worth studying
 
+- [Galactic quasi-polynomial quantum algorithms for integral and module lattices](https://raw.githubusercontent.com/anthropics/formal-math/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf) — Anthropic: an internal research Claude model discovered quasi-polynomial-time quantum algorithms for lattice problems underlying ML-KEM/ML-DSA, Lean-verified; the paper's own abstract and an independent cryptographer review both state the result is asymptotic only, not a practical break.
 - [Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor](https://arxiv.org/abs/2611.36787) — Guo, Ye, Wang, Tang, Jiang, Jiang, Zou, You, Zhang: a general-purpose LLM agent, guided by a modular expert-distilled Skills library with deterministic safety checks outside the model, autonomously ran calibration/maintenance on a real neutral-atom platform for 90 days and 850+ engagements.
 - [AC0 ⊄ BQAC0/qpoly via Sublinear-Degree Pauli Approximation](https://arxiv.org/abs/2611.34803) — Sun, Wang (Chinese Academy of Sciences): proves shallow classical circuits are not contained in quantum circuits with classical advice — a clean, concrete limit on where quantum advantage can exist.
 - [Classical algorithms for sparse random Hamiltonians via free probability](https://arxiv.org/abs/2611.33128) — Ding, King, Schuster (Google Quantum AI): a classical algorithm nearly matches quantum simulation speed for sparse random Hamiltonians, directly challenging "the widest conjectured example" of quantum advantage.
@@ -47,16 +48,15 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 - [Qubrio: Multi-Agent LLM Compilation for Neutral-Atom Quantum Processors](https://arxiv.org/abs/2611.02269) — UC San Diego, Rice, QuEra, RIT, UW-Madison (NeurIPS 2026): LLM proposal agents plus deterministic verifiers compile circuits for neutral-atom QPUs, reaching ~4.7x average runtime reduction and up to 2,263x fidelity gains over a hand-engineered baseline.
 - [A Tensor-Algebraic No-Go Theorem for High-Dimensional Photonic GHZ States Discovered with AlphaProof Nexus](https://arxiv.org/abs/2611.26300) — Krenn, Firsching, Tsoukalas, Gajjala, Gu, Chaudhuri: an AI system proves no complex-weighted monochromatic quantum graph exists for any even N≥4 photonic GHZ state above qudit dimension 2.
 - [Contextuality at scale](https://doi.org/10.1126/science.aec3042) — Google Quantum AI (Science): measures contextuality on 72-/105-qubit Willow processors, beating classical bounds while stating up front that the circuits remain classically simulable — a model of hype-skeptic-compliant advantage reporting.
-- [TCBP-JOBS: GPU-Accelerated Quantum Error Correction](https://arxiv.org/abs/2611.21321) — Howe, Maurya, Olle, Basov, Li, Lietz, Young, Svore: a learned fault-probability model guides parallel GPU beam search, matching the Tesseract decoder's accuracy at serial speedups up to 13,000x.
 
 ## Community pulse
 
 _Unverified intake — community signals, not trend evidence._
 
-- A Hacker News front-page story claiming "Anthropic has made a major breakthrough in theoretical cryptanalysis" traces only to a social-media post; the one confirmable AI-cryptanalysis claim behind the wider panic is a classical (non-quantum) attack on a post-quantum signature scheme, not an RSA/elliptic-curve break.
-- Scott Aaronson's blog posted a satirical account of fielding calls about that same rumor, reiterating that no credible claim backs it.
-- r/QuantumComputing stayed unreachable this run (Tavily quota-exhausted, direct fetch refused).
+- Hacker News and several digests carried the week-long "Anthropic cryptanalysis" rumor to its resolution (see the LLM/agentic quantum reasoning trend above) — community chatter correctly anticipated a real result, though early framing overstated its practical impact.
+- Scott Aaronson's blog carried the most detailed independent technical commentary on the result as it unfolded.
+- r/QuantumComputing showed no new on-axis discussion this run.
 
 ---
 
-**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (26)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-11-30](reports/2026-11-30.md) · weekly: [2026-W48](reports/weekly/2026-W48.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
+**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (25)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-01](reports/2026-12-01.md) · weekly: [2026-W48](reports/weekly/2026-W48.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
