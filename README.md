@@ -1,14 +1,14 @@
 # Quantum AI Radar
 
-![trends](https://img.shields.io/badge/trends-17-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-10-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-28-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--04-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-17-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-10-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-24-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--05-2f9e44?style=flat-square)
 
 Autonomous radar tracking the quantum-computing research frontier and its intersection with AI — quantum machine learning, enabling hardware and error correction, and the classical-quantum boundary — for quantum-computing researchers. Generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-04):**
-- [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design) swapped in [device-wide differentiable noise-model learning from many circuits at once](https://arxiv.org/abs/2612.06305), validated on Google's Quantum Virtual Machine.
-- [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) swapped in a [resource-theoretic bound on when stabilizer tensor networks can and cannot classically simulate a quantum state](https://arxiv.org/abs/2612.05603).
-- Four more trends resolved standing candidates: [QML trainability](TRENDS.md#id-trend-004-qml-trainability-barren-plateaus-and-noise-robustness-theory) (a [matched-budget baseline testing whether training is worth it](https://arxiv.org/abs/2612.06036)), [Neural Quantum States](TRENDS.md#id-trend-005-neural-quantum-states-classical-neural-network-ansätze-for-quantum-many-body-wavefunctions) (a [Kolmogorov-Arnold-Network NQS ansatz](https://arxiv.org/abs/2612.05785)), [Quantum reservoir computing](TRENDS.md#id-trend-008-quantum-reservoir-computing-fixed-quantum-dynamics-as-a-trainable-readout-feature-map) ([tensor-network reservoir memory under truncation](https://arxiv.org/abs/2612.06309)), and [AI-for-quantum (circuit synthesis)](TRENDS.md#id-trend-012-ai-for-quantum-circuit-synthesis-leg-generativetransformer-models-that-directly-synthesize-quantum-circuits) ([curriculum-RL state-preparation circuit search](https://arxiv.org/abs/2612.05973)).
-- Watchlist held near 28: 4 drops, 4 adds (an [IQM/Multiverse/Allianz quantum-ML cybersecurity benchmark](TRENDS.md#observation_queue) among them, vendor PR only).
+**Since last scan (2026-12-05):**
+- [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) swapped in a [2nd independent realistic wall-clock-cost paper for hybrid quantum PINNs](https://arxiv.org/abs/2611.34755), this week's hard-cap queue burndown.
+- [Quantum kernels & feature maps](TRENDS.md#id-trend-015-quantum-kernels--feature-maps-expressivity-encoding-budgets-and-application-scale-benchmarking) swapped in a [real-hardware thermoelectric-materials demonstration](https://arxiv.org/abs/2611.37121).
+- [QML/QEC security](TRENDS.md#id-trend-017-qmlqec-security-adversarial-attacks-on-and-defenses-for-quantum-classical-ml-components) confidence raised to high — 9 independent groups now corroborate the trend.
+- Weekly recalibration: watchlist burned down 28 → 24 (2 promotions, 2 drops); study shelf pruned to the last 30 days.
 
 ## Trends
 
@@ -59,4 +59,4 @@ _Unverified intake — community signals, not trend evidence._
 
 ---
 
-**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (28)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-04](reports/2026-12-04.md) · weekly: [2026-W48](reports/weekly/2026-W48.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
+**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (24)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-04](reports/2026-12-04.md) · weekly: [2026-W49](reports/weekly/2026-W49.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
