@@ -1,14 +1,14 @@
 # Quantum AI Radar
 
-![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-35-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--11-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-25-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--12-2f9e44?style=flat-square)
 
 Autonomous radar tracking the quantum-computing research frontier and its intersection with AI — quantum machine learning, enabling hardware and error correction, and the classical-quantum boundary — for quantum-computing researchers. Generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-11):**
-- **New trend** · [Quantum components for LLMs](TRENDS.md#id-trend-019-quantum-circuits-as-components-inside-classical-large-language-model-pipelines-adapters-memory-and-transformer-block-replacement) — [quantum memory on a real Quantinuum H2 processor beats a proven classical-memory bound for long-context language models](https://arxiv.org/abs/2612.16703), the 3rd independent group on this forming sub-theme.
-- 5 evidence swaps across [Practical QEC tooling](TRENDS.md#id-trend-001-practical-qec-tooling-near-term-error-detection-and-the-path-to-ftqc) ([a loss-aware neural decoder for neutral-atom codes](https://arxiv.org/abs/2612.16311)), [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design) ([ML-driven polarization stabilization on deployed fiber-optic quantum links](https://arxiv.org/abs/2612.14286)), [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning) ([D-Wave's own first appearance, a 4096-qubit annealer as a generative prior](https://arxiv.org/abs/2612.15807)), [QML trainability](TRENDS.md#id-trend-004-qml-trainability-barren-plateaus-and-noise-robustness-theory) ([speed limits for coherent quantum learning](https://arxiv.org/abs/2612.15679)) and [QML generalization theory](TRENDS.md#id-trend-007-qml-generalization-theory-bounds-phenomenology-and-the-reference-structure-requirement) ([resolving a 31-day-quiet standing candidate](https://arxiv.org/abs/2612.06689)).
-- 8 new finds routed to the [watchlist](TRENDS.md#observation_queue), including a capture-leak fix for [Quantinuum's real-time-GPU-decoded Helios demonstration](https://arxiv.org/abs/2612.02257) that had sat named-but-unqueued since Dec-3.
-- Queue burndown dropped 3 stale/narrow watchlist items.
+**Since last scan (2026-12-12, weekly recalibration):**
+- **Watchlist burndown** · the [weekly recalibration](reports/weekly/2026-W50.md) resolved the 10 oldest-stale [watchlist](TRENDS.md#observation_queue) items (hard-cap burndown), bringing it from 35 down to 25.
+- **Ledger hygiene** · fixed two phantom "queued" references in [Practical QEC tooling](TRENDS.md#id-trend-001-practical-qec-tooling-near-term-error-detection-and-the-path-to-ftqc)'s own notes for items that had actually been dropped ([arXiv:2612.02257](https://arxiv.org/abs/2612.02257), [arXiv:2612.07034](https://arxiv.org/abs/2612.07034)).
+- **Study shelf pruned** · 13 picks older than 30 days removed from [Worth studying](TRENDS.md#study_shelf); 34 remain.
+- **Self-amendment** · added a dedicated classical–quantum-boundary triage sub-step to the [daily routine](routines/daily.md) after that axis sat under its fair-share floor for a 3rd straight week.
 
 ## Trends
 
@@ -48,7 +48,6 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 - [An Intuitive Guide, Formal Complexity Audit, and rank⁴ Upper-Bound Compression for Galactic Quantum Module-Lattice Algorithms](https://eprint.iacr.org/2026/3153) — Komissarov: an independent Lean-4-checked audit of Anthropic's "galactic" lattice-algorithms monograph, tightening the certified bound while reconfirming it stays far outside NIST PQC parameter ranges.
 - [Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale](https://arxiv.org/abs/2612.06857) — Hu, Zhang: an LLM agent writes bespoke per-code search/pruning algorithms, resolving 26 previously-unresolved QEC code distances up to 32,768 qubits.
 - [Haiqu Orqid](https://haiqu.ai/eftqc) — Haiqu: an open-source toolkit unifying the fragmented early-fault-tolerant-QEC software stack (circuit, code, compiler, noise model, decoder) behind one pipeline.
-- [Neutral-atom quantum features as complementary structural encodings for graph learning](https://arxiv.org/abs/2611.08821) — Garrigues, Sokolov, Hecker, Moro, Acheche (Pasqal, NeurIPS 2026): a neutral-atom QPU as a complementary feature source for GNNs, with an explicit no-advantage disclaimer.
 - [Toward Foundation Models for Quantum Dynamics with Provable Generalization](https://arxiv.org/abs/2611.41625) — Duan, Mo, Luo: a physics-grounded foundation model learns observable quantum-dynamics evolution with an explicit provable-generalization-bound framing.
 
 ## Community pulse
@@ -61,4 +60,4 @@ _Unverified intake — community signals, not trend evidence._
 
 ---
 
-**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (35)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-11](reports/2026-12-11.md) · weekly: [2026-W49](reports/weekly/2026-W49.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
+**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (25)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-11](reports/2026-12-11.md) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
