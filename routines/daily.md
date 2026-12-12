@@ -78,6 +78,16 @@ distinction governs what you DO with a hit, not whether you CHECK it.
   (jcmgray/quimb, google/TensorNetwork, ITensor/ITensors.jl, quantumlib/OpenFermion,
   tensorflow/quantum) — name each individually every run, distinct from the 8 PyPI-tracked
   frameworks it keeps getting bundled or dropped into/from.
+  **(AMENDED W50, proposed W49 — motivated by the classical–quantum-boundary axis (axis 3)
+  sitting under its AXIS FLOOR share for 3 consecutive weeks, W48/W49/W50, while axis 1's
+  higher paper volume keeps winning the generic significance-first triage):** give axis 3 its
+  OWN dedicated triage sub-step within this sweep, run every day regardless of what axis 1
+  yields: (a) a keyword pass over the day's arXiv quant-ph/cs.LG pull specifically for
+  dequantization / classical-simulation / tensor-network / "honest baseline" terms, even after
+  the generic significance-first triage has already moved on; (b) a standing-candidate check
+  over trend-006's and trend-011's own queued/flagged-next-candidate backlog before closing out
+  the run. Report one line on what this sub-step found, even when empty, inside the Axis 3
+  line of the day's `Axes:` block.
 - **Community pulse (every run, intake only)** — `radar-pulse`: iterate the social/curator
   lists; multi-channel earthquake check; feeds `observation_queue` unverified + the pulse
   note. Never evidence; never name individuals.
