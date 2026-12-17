@@ -1,14 +1,14 @@
 # Quantum AI Radar
 
-![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-30-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--16-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-31-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--17-2f9e44?style=flat-square)
 
 Autonomous radar tracking the quantum-computing research frontier and its intersection with AI — quantum machine learning, enabling hardware and error correction, and the classical-quantum boundary — for quantum-computing researchers. Generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-15):**
-- **AI resolves a 25-year-old QEC-theory open question** · [LLM/agentic quantum reasoning](TRENDS.md#id-trend-009-llmagentic-ai-reasoning-about-quantum-circuits-algorithms-and-proofs) — working with Gemini 4, Patrick Hayden proves [passive quantum memory is possible in three dimensions](https://arxiv.org/pdf/2611.21749), a question open since Kitaev, with a Lean-4-verified proof.
-- **A second classical method dequantizes Google's Willow experiment** · [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) — Scott Aaronson co-authors a [classical OTOC reproduction](https://arxiv.org/abs/2612.25068) spanning Google, IBM and Algorithmiq/BlueQubit experiments at once.
-- **New stage** · [Quantum components for LLMs](TRENDS.md#id-trend-019-quantum-circuits-as-components-inside-classical-large-language-model-pipelines-adapters-memory-and-transformer-block-replacement) seed → emerging — [QUILT](https://arxiv.org/abs/2612.24643) uses PQC-learned static biases to recover pruned LLM mixture-of-experts layers, a 4th independent group one day after this trend's creation.
-- **Watchlist** · [watchlist](TRENDS.md#observation_queue) at 30 after resolving 6 items (2 promoted to evidence, 4 dropped) against a high-intake day.
+**Since last scan (2026-12-16):**
+- **A classical recipe dequantizes a widely-used QML kernel family** · [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) — [a provably efficient classical simulation](https://arxiv.org/abs/2612.25597) handles quantum kernels built from IQP embeddings, a standard QML data-encoding family usually justified by IQP circuits' conjectured hardness.
+- **IBM learns temporally-correlated noise on real hardware** · [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design) — [a non-Markovian noise model](https://arxiv.org/abs/2612.25327) with quasistatic fluctuators, learned from Pauli-expectation decay and validated on `ibm_aachen`.
+- **Source heal owed** · r/QuantumComputing has returned no usable results for 3+ consecutive daily runs across every documented access method; flagged for the weekly and the curator.
+- **Watchlist** · [watchlist](TRENDS.md#observation_queue) at 31 after a 2nd high-yield day in a row (5 drops, 6 adds, 0 promotions).
 
 ## Trends
 
@@ -16,8 +16,8 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 
 | trend | stage | latest signal |
 |-------|-------|---------------|
-| [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design) | 🚀 accelerating | [2026-12-15](https://arxiv.org/abs/2612.24639) |
-| [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) | 🚀 accelerating | [2026-12-15](https://arxiv.org/abs/2612.25068) |
+| [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design) | 🚀 accelerating | [2026-12-15](https://arxiv.org/abs/2612.25327) |
+| [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) | 🚀 accelerating | [2026-12-15](https://arxiv.org/abs/2612.25597) |
 | [Quantum reservoir computing](TRENDS.md#id-trend-008-quantum-reservoir-computing-fixed-quantum-dynamics-as-a-trainable-readout-feature-map) | 🚀 accelerating | [2026-12-14](https://arxiv.org/abs/2612.21577) |
 | [Quantum-advantage frontier](TRENDS.md#id-trend-011-quantum-advantage-frontier-provable-learning-separations-and-honest-quantum-classical-crossovers) | 🚀 accelerating | [2026-12-14](https://arxiv.org/abs/2612.22786) |
 | [Practical QEC tooling](TRENDS.md#id-trend-001-practical-qec-tooling-near-term-error-detection-and-the-path-to-ftqc) | 🚀 accelerating | [2026-12-12](https://arxiv.org/abs/2612.20011) |
@@ -37,6 +37,7 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 
 ## Worth studying
 
+- [Efficient Classical Simulation of Quantum Kernels Based on Instantaneous Quantum Polynomial Embeddings](https://arxiv.org/abs/2612.25597) — Egginger, Mandl, Kueng, Kofler: a provably efficient classical simulation protocol for quantum kernels built from IQP embeddings — a concrete, checkable test for a widely-used QML data-encoding family.
 - [Robust Passive Quantum Memory in Three Dimensions, Part I](https://arxiv.org/pdf/2611.21749) — Patrick Hayden: working with Gemini 4, settles that passive quantum memory is possible in 3D, a question open since Kitaev, Lean-4-verified.
 - [Classical simulation of quantum scrambling experiments](https://arxiv.org/abs/2612.25068) — Cárdenes Wuttig, Ding, Aaronson, Dunham, Mezzacapo, Kyoseva: classically reproduces three separate OTOC experiments (Google, IBM, Algorithmiq/BlueQubit) at once.
 - [Coherent-core simulation of out-of-time-order correlators](https://arxiv.org/abs/2612.17283) — Bermejo, Cerezo: a classical simulation method reproduces Google's Willow "Quantum Echoes" OTOC benchmarks, beating Willow's own SNR at 3000x less classical runtime.
@@ -54,10 +55,10 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 
 _Unverified intake — community signals, not trend evidence._
 
-- Hacker News and the curated digests remain dominated by business/funding news and the post-quantum-cryptography-migration wave; nothing new on-axis this run.
-- A leading independent voice published an opinion piece warning that AI-driven mathematics proofs could upend quantum computing theory — commentary, not a technical result.
-- r/QuantumComputing returned no results for a second consecutive day; Quantum Computing Stack Exchange and Unitary Fund showed only routine content.
+- Hacker News and the curated digests remain dominated by business/funding news; the curated-digest sweep's only genuinely new find was a Dec-6 backlog item on error-mitigated quantum hyperdimensional computing.
+- An independent voice reported a classical (non-quantum) AI-discovered elliptic-curve-discrete-log algorithm making headlines — checked and excluded as out of this radar's quantum-computing scope despite its cryptographic significance.
+- r/QuantumComputing returned no usable results for a 3rd+ consecutive day across every documented access method (tvly search, both WebFetch fallbacks); escalated as a heal-owed item.
 
 ---
 
-**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (30)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-16](reports/2026-12-16.md) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
+**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (31)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-17](reports/2026-12-17.md) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
