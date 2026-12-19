@@ -1,14 +1,13 @@
 # Quantum AI Radar
 
-![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-37-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--18-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-11-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-25-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--19-2f9e44?style=flat-square)
 
 Autonomous radar tracking the quantum-computing research frontier and its intersection with AI — quantum machine learning, enabling hardware and error correction, and the classical-quantum boundary — for quantum-computing researchers. Generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-17):**
-- **A trainability method cuts gradient cost 62.5% and runs on real IonQ hardware** · [QML trainability](TRENDS.md#id-trend-004-qml-trainability-barren-plateaus-and-noise-robustness-theory) — [exact geodesic transport](https://www.nature.com/articles/s41534-026-01425-6), newly peer-reviewed in npj Quantum Information, trains a variational circuit along Riemannian geodesics with a built-in convergence guarantee.
-- **A world model samples from fixed quantum evolution with no trained circuit at all** · [Quantum reservoir computing](TRENDS.md#id-trend-008-quantum-reservoir-computing-fixed-quantum-dynamics-as-a-trainable-readout-feature-map) — [a Hamiltonian-native JEPA](https://arxiv.org/abs/2612.27936) removes the parameter-shift-trained circuit entirely, sidestepping barren plateaus by construction.
-- **Ledger-wide capture-leak sweep catches 9 untracked signals** · a mechanical check of every trend's notes against the [watchlist](TRENDS.md#observation_queue) found 9 items long described as "queued" that never got a bullet; fixed this run (4 kept, 5 dropped as stale).
-- **Watchlist** · [watchlist](TRENDS.md#observation_queue) at 37 after the capture-leak fixes plus 10 burndown resolutions and 7 fresh finds.
+**Since last scan (2026-12-18):**
+- **An agentic AI system brought up quantum processors at four institutions with no physicist in the loop** · [Agentic AI lab automation](TRENDS.md#id-trend-013-agentic-ai-directly-operating-quantum-hardware-and-lab-infrastructure-end-to-end) — Quantum Machines' [Quanta](https://www.quantum-machines.co/resources/blog/quanta-agentic-ai-quantum-control) calibrates previously-unseen QPUs from scratch, caught by this week's dormancy probe.
+- **Confidence raised to high** · [Quantum components for LLMs](TRENDS.md#id-trend-019-quantum-circuits-as-components-inside-classical-large-language-model-pipelines-adapters-memory-and-transformer-block-replacement) — 4 independent groups now splice quantum circuits into otherwise-classical LLM pipelines, including [QUILT](https://arxiv.org/abs/2612.24643)'s pruned-MoE-layer recovery.
+- **Weekly recalibration trims the watchlist** · [watchlist](TRENDS.md#observation_queue) 37 → 25 after resolving the 12 oldest-over-cap signals (promote-or-drop, none silently dropped).
 
 ## Trends
 
@@ -32,7 +31,7 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 | [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning) | 📈 emerging | [2026-12-11](https://arxiv.org/abs/2612.18058) |
 | [SQD extensions](TRENDS.md#id-trend-018-sample-based-quantum-diagonalization-sqd-extending-a-hybrid-sampling-diagonalization-technique-beyond-its-chemistry-origins) | 📈 emerging | [2026-12-11](https://arxiv.org/abs/2612.18880) |
 | [QML/QEC security](TRENDS.md#id-trend-017-qmlqec-security-adversarial-attacks-on-and-defenses-for-quantum-classical-ml-components) | 📈 emerging | [2026-12-08](https://arxiv.org/abs/2612.08831) |
-| [Agentic AI lab automation](TRENDS.md#id-trend-013-agentic-ai-directly-operating-quantum-hardware-and-lab-infrastructure-end-to-end) | 📈 emerging | [2026-11-27](https://arxiv.org/abs/2611.36787) |
+| [Agentic AI lab automation](TRENDS.md#id-trend-013-agentic-ai-directly-operating-quantum-hardware-and-lab-infrastructure-end-to-end) | 📈 emerging | [2026-12-08](https://www.quantum-machines.co/resources/blog/quanta-agentic-ai-quantum-control) |
 | [Quantum transformers and attention](TRENDS.md#id-trend-016-quantum-transformers-and-attention-pqc-based-attention-mechanisms-for-sequence-and-signal-processing) | 💤 dormant | [2026-11-12](https://arxiv.org/abs/2611.15250) |
 
 ## Worth studying
@@ -55,9 +54,9 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 _Unverified intake — community signals, not trend evidence._
 
 - Hacker News and the curated digests remain dominated by business/funding news; one digest flagged a quantum-assisted Go-playing demo on Quantinuum/IBM hardware, a vendor press release with no technical paper yet.
-- An independent voice's writeup on a now-peer-reviewed quantum-circuit-training method was the only non-routine journal-digest signal this run.
-- r/QuantumComputing returned no usable results for a 4th+ consecutive day across every documented access method (tvly search, both WebFetch fallbacks); a standing-degraded status is now proposed for the next weekly.
+- An independent voice's writeup on a now-peer-reviewed quantum-circuit-training method was the only non-routine journal-digest signal this week.
+- r/QuantumComputing has returned no usable results for 5 consecutive checks across every documented access method; now marked standing-degraded rather than re-attempted daily.
 
 ---
 
-**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (37)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-18](reports/2026-12-18.md) · weekly: [2026-W50](reports/weekly/2026-W50.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
+**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (25)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-18](reports/2026-12-18.md) · weekly: [2026-W51](reports/weekly/2026-W51.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
