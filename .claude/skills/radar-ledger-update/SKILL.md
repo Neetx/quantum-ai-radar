@@ -3,6 +3,7 @@ name: radar-ledger-update
 description: |
   Safely update TRENDS.md (the Quantum AI Radar ledger): append evidence, move stages, manage observation_queue, source_rotation and strategy_notes without breaking the file contract. Use every time TRENDS.md is edited, before committing radar updates, and when promoting or archiving trends.
   observation_queue keeps only its live bullets inline; its historical resolution narration lives in logs/queue_history.md (externalized 2026-11-14, W46).
+  Each trend's notes field keeps only its most recent 1-2 dated entries inline; older history lives in logs/trend_notes_history.md (externalized 2026-12-26, W52).
 ---
 
 # Update the ledger safely
@@ -32,6 +33,18 @@ structure is a contract.
   `pinned: true`, `stage`, `confidence`, `first_observed`, `last_evidence`,
   `evidence:` (list), `notes:`.
 - Evidence line: `- YYYY-MM-DD — URL — one line of context`.
+- `notes:` is a single-line field but keeps only the trend's most recent 1-2 dated entries
+  (the last 2 `Weekly recalibration (...)`/`Daily (...)` markers onward) — its OLDER history
+  externalizes to `logs/trend_notes_history.md` (applied 2026-12-26, W52, per the W51
+  cooling-period proposal; motivated by TRENDS.md reaching 607KB, exceeding the standard
+  file-read tool's size limit, with individual `notes` fields up to 51KB). When a trend's
+  notes field accumulates a 3rd+ dated marker beyond the 2 being kept inline, move the older
+  prefix (verbatim) to `logs/trend_notes_history.md` under that trend's own `### trend-NNN`
+  heading, and prepend a one-line pointer sentence to what remains inline (see existing
+  examples in TRENDS.md and the log file for the exact phrasing). This is routine ledger
+  hygiene, not a daily-run requirement — do it whenever a trend's notes field grows unwieldy
+  (a weekly run is the natural point to check, same cadence as the queue/study_shelf
+  burndown), never by deleting or editing the moved history.
 
 ## Rules
 
@@ -88,8 +101,8 @@ grep -n '^## ' TRENDS.md
 grep -c '^### \[id: ' TRENDS.md          # trend count matches expectations
 grep -nE '^  - [0-9]{4}-[0-9]{2}-[0-9]{2} — ' TRENDS.md | head -3   # evidence format
 grep -n '^Last updated:' TRENDS.md       # date is today
-# the four externalized logs must exist and only grow (append-only):
-for f in source_rotation strategy_notes calibration queue_history; do
+# the five externalized logs must exist and only grow (append-only):
+for f in source_rotation strategy_notes calibration queue_history trend_notes_history; do
   test -f logs/$f.md && printf '%-16s ' $f && tail -1 logs/$f.md | head -c 70 && echo
 done
 # TRENDS.md must NOT have regrown a log body — source_rotation/strategy_notes/calibration

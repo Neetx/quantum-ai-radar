@@ -196,7 +196,15 @@ every run.
   sustained multi-week confirmation; otherwise `medium`.
 - `observation_queue` maintenance (every run): add today's weak signals; promote those that
   clear the bar; cap-driven burndown to ~25 (resolve the oldest — promote or drop with a
-  one-line reason in today's report; never silently delete). GUARD (amended W38, motivated by
+  one-line reason in today's report; never silently delete). MIRROR REQUIREMENT (amended W52,
+  proposed W51 — motivated by 3 of the W51 week's 4 dailies, then 2 MORE dailies the following
+  week (12-24, 12-25), skipping the `logs/queue_history.md` mirror despite narrating the
+  resolution in-report; the W51 weekly's one-time backfill did not stop the pattern from
+  recurring): every promote/drop resolution narrated in today's report MUST ALSO be appended,
+  same run, to `logs/queue_history.md` — not just left in the day's own report text. This is
+  not optional/best-effort: treat a report that narrates a resolution without the matching
+  `logs/queue_history.md` append as an incomplete run step, the same severity as a phantom
+  drop. GUARD (amended W38, motivated by
   the W37 process-hygiene finding — a daily narrated 3 drops that were never actually removed
   from the file): immediately after narrating any drop in the day's report, mechanically
   `grep '<id>' TRENDS.md` to confirm the bullet is actually gone before finalizing the report —

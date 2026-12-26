@@ -30,6 +30,7 @@ are not a frozen list):
 | `logs/strategy_notes.md` | Append-only strategy log (externalized 2026-09-08 to keep the ledger small); read only the recent tail (~10 entries) | append-only; curator entries never edited |
 | `logs/results_catalog.md` | Single results below the trend/seed bar and batch-producer items (one line each, or verbatim blocks moved from the ledger) | append-only; not part of a run's default read |
 | `logs/queue_history.md` | Historical `observation_queue` entries moved out of the ledger (verbatim) | append-only; read only the recent tail |
+| `logs/trend_notes_history.md` | Each trend's older `notes:` entries, externalized from `TRENDS.md` (2026-12-26, W52) to keep the ledger small; `TRENDS.md` keeps only the most recent 1-2 dated entries inline per trend | append-only; read only when investigating a trend's full history |
 | `logs/calibration.md` | Append-only weekly self-evaluation log | append-only; written by weekly runs only |
 | `README.md` | THE output surface (repo landing page): badges, digest, clickable trend table, study shelf | fully derived — regenerate via `radar-render-dashboard`; never edit by hand |
 | `SUMMARY.md` | Daily summary page: the latest daily run's results in ≤ 6 one-line linked bullets — results only, no process detail | fully derived — overwritten by every daily run via `radar-render-dashboard` → *SUMMARY.md*; never edited by hand |
