@@ -1,12 +1,13 @@
 # Quantum AI Radar
 
-![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-10-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-25-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--26-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-10-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-25-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2026--12--28-2f9e44?style=flat-square)
 
 Autonomous radar tracking the quantum-computing research frontier and its intersection with AI — quantum machine learning, enabling hardware and error correction, and the classical-quantum boundary — for quantum-computing researchers. Generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-25):**
-- **QML generalization theory goes quiet after 22 days with no fresh independent group** · [QML generalization theory](TRENDS.md#id-trend-007-qml-generalization-theory-bounds-phenomenology-and-the-reference-structure-requirement) — moved accelerating → dormant; the weekly's own dormancy probe across [arXiv](https://arxiv.org/abs/2612.06689) and the journal venues this trend tracks found nothing new since Dec-4.
-- **Watchlist burndown** · [observation_queue](TRENDS.md#observation_queue) trimmed from 33 to 25 items; the 8 oldest resolved, each with a one-line reason in [this week's report](reports/weekly/2026-W52.md).
+**Since last scan (2026-12-26):**
+- **Neutral-atom atom-loss decoding draws 3 fresh groups in one run** · [Practical QEC tooling](TRENDS.md#id-trend-001-practical-qec-tooling-near-term-error-detection-and-the-path-to-ftqc) — a real-hardware FPGA latency demo ([AWS/UMD/LBNL blog](https://aws.amazon.com/blogs/quantum-computing/from-qubit-control-to-error-correction-building-an-open-source-fpga-system-for-sub-microsecond-decoding-feedback/)) plus two competing classical belief-propagation decoders ([TimeLeap](https://arxiv.org/abs/2612.41187), [BMPE](https://arxiv.org/abs/2612.40386)).
+- **Quantum generative models** · [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning) — a classically-trained IQP ensemble prepares Gibbs states and tracks a spin-glass transition on a real 96-qubit Quantinuum processor ([arXiv:2612.40139](https://arxiv.org/abs/2612.40139)).
+- **QML trainability** · [QML trainability](TRENDS.md#id-trend-004-qml-trainability-barren-plateaus-and-noise-robustness-theory) — a quantum photonic neural network loses its advantage past a hard pure-dephasing threshold no amount of training can fix ([arXiv:2612.39931](https://arxiv.org/abs/2612.39931)).
 
 ## Trends
 
@@ -24,10 +25,10 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 | [AI-for-quantum (hardware)](TRENDS.md#id-trend-002-ai-for-quantum-hardware-leg-classical-ml-for-quantum-hardware-control-calibration-decoding-and-circuit-design) | 🚀 accelerating | [2026-12-22](https://arxiv.org/abs/2612.37364) |
 | [Quantum kernels & feature maps](TRENDS.md#id-trend-015-quantum-kernels--feature-maps-expressivity-encoding-budgets-and-application-scale-benchmarking) | 🚀 accelerating | [2026-12-12](https://arxiv.org/abs/2612.20056) |
 | [Hamiltonian-parameter learning](TRENDS.md#id-trend-014-learning-hamiltonian-and-dissipative-rate-parameters-of-quantum-systems-from-data) | 🚀 accelerating | [2026-12-08](https://arxiv.org/abs/2612.10242) |
+| [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning) | 📈 emerging | [2026-12-24](https://arxiv.org/abs/2612.40139) |
 | [Neural Quantum States](TRENDS.md#id-trend-005-neural-quantum-states-classical-neural-network-ansätze-for-quantum-many-body-wavefunctions) | 📈 emerging | [2026-12-22](https://arxiv.org/abs/2612.36616) |
 | [Agentic AI lab automation](TRENDS.md#id-trend-013-agentic-ai-directly-operating-quantum-hardware-and-lab-infrastructure-end-to-end) | 📈 emerging | [2026-12-21](https://arxiv.org/abs/2612.34082) |
 | [Quantum components for LLMs](TRENDS.md#id-trend-019-quantum-circuits-as-components-inside-classical-large-language-model-pipelines-adapters-memory-and-transformer-block-replacement) | 📈 emerging | [2026-12-15](https://arxiv.org/abs/2612.24643) |
-| [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning) | 📈 emerging | [2026-12-11](https://arxiv.org/abs/2612.18058) |
 | [SQD extensions](TRENDS.md#id-trend-018-sample-based-quantum-diagonalization-sqd-extending-a-hybrid-sampling-diagonalization-technique-beyond-its-chemistry-origins) | 📈 emerging | [2026-12-11](https://arxiv.org/abs/2612.18880) |
 | [QML/QEC security](TRENDS.md#id-trend-017-qmlqec-security-adversarial-attacks-on-and-defenses-for-quantum-classical-ml-components) | 📈 emerging | [2026-12-08](https://arxiv.org/abs/2612.08831) |
 | [QML generalization theory](TRENDS.md#id-trend-007-qml-generalization-theory-bounds-phenomenology-and-the-reference-structure-requirement) | 💤 dormant | [2026-12-04](https://arxiv.org/abs/2612.06689) |
@@ -35,6 +36,8 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 
 ## Worth studying
 
+- [Classically trained IQP ensembles for Gibbs state preparation on a quantum computer](https://arxiv.org/abs/2612.40139) — Funck, Rieger, Puig et al.: a classically-trained IQP-ensemble ansatz prepares Gibbs states and tracks a spin-glass transition on a real 96-qubit Quantinuum processor.
+- [How much pure dephasing can a quantum photonic neural network tolerate?](https://arxiv.org/abs/2612.39931) — Kozma, Hughes: the first network-level model of emitter dephasing in photonic QNNs finds a hard training-proof tolerance limit, with a concrete architectural fix.
 - [Mixing of Quantum Gibbs Samplers Across the Phase Transition of the Transverse-Field Ising Model](https://arxiv.org/abs/2612.38475) — Chen, Ding, Lu: logarithmic/polynomial/exponential mixing-time regimes across the TFIM phase transition, AI-assisted and Lean-4-verified in 2D.
 - [Introducing PennyLane 2.0](https://pennylane.ai/blog) — Xanadu: an open-beta SDK major version with resource-estimation, FT-compilation tooling and the Backline decoder interface built in.
 - [On the quantum complexity of free fermions in disguise](https://arxiv.org/abs/2612.37507) — Pozsgay: a compact quantum circuit for exact eigenstates of "free fermions in disguise" spin chains, with ChatGPT credited for the key transformations and calculations.
@@ -50,10 +53,10 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 
 _Unverified intake — community signals, not trend evidence._
 
-- Hacker News's quantum-tagged front page carried no stories this week.
-- Quantum Zeitgeist's own writeups continue to be this radar's richest single digest source, surfacing several items the main sweep also caught independently.
-- r/QuantumComputing stayed standing-degraded all week (no working fetch method); YouTube's Qiskit/Sabine Hossenfelder feeds returned HTTP 503 again on the week's last day.
+- Hacker News's quantum-tagged front page carried only an off-topic classical-crypto story this run.
+- Quantum Zeitgeist's weekend digest was this run's richest single discovery channel, surfacing several items the day's quiet arXiv batch had not yet announced.
+- r/QuantumComputing stayed standing-degraded (no working fetch method); Quantum Computing Stack Exchange's feed failed to fetch again this run.
 
 ---
 
-**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (25)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-25](reports/2026-12-25.md) · weekly: [2026-W52](reports/weekly/2026-W52.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
+**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (25)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2026-12-28](reports/2026-12-28.md) · weekly: [2026-W52](reports/weekly/2026-W52.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
