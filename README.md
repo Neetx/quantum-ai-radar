@@ -1,18 +1,18 @@
 # Quantum AI Radar
 
-![trends](https://img.shields.io/badge/trends-18-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-10-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-22-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2027--01--01-2f9e44?style=flat-square)
+![trends](https://img.shields.io/badge/trends-17-3266ad?style=flat-square) ![accelerating](https://img.shields.io/badge/accelerating-10-e8590c?style=flat-square) ![watchlist](https://img.shields.io/badge/watchlist-25-6c757d?style=flat-square) ![updated](https://img.shields.io/badge/updated-2027--01--02-2f9e44?style=flat-square)
 
 Autonomous radar tracking the quantum-computing research frontier and its intersection with AI — quantum machine learning, enabling hardware and error correction, and the classical-quantum boundary — for quantum-computing researchers. Generated from [TRENDS.md](TRENDS.md).
 
-**Since last scan (2026-12-31):**
+**Since last scan (2027-01-02, weekly recalibration):**
+- **Quantum transformers and attention archived** · [ARCHIVE.md](ARCHIVE.md#archive--quantum-ai-radar) — 51 days quiet with a genuinely empty dormancy probe on its own PQC-attention axis; the field's attention plausibly shifted toward splicing quantum components into existing LLMs instead ([Quantum components for LLMs](TRENDS.md#id-trend-019-quantum-circuits-as-components-inside-classical-large-language-model-pipelines-adapters-memory-and-transformer-block-replacement)).
+- **A provable quantum advantage for sample-based diagonalization, found via this week's dormancy probe** · [SQD extensions](TRENDS.md#id-trend-018-sample-based-quantum-diagonalization-sqd-extending-a-hybrid-sampling-diagonalization-technique-beyond-its-chemistry-origins) — SKQD is shown complete for FNP∩FBQP, realizing any instance of classically-verifiable quantum advantage on hard instances as tough as integer factoring ([arXiv:2612.31330](https://arxiv.org/abs/2612.31330)).
+- **Two more SQD primaries queued for a future cap-swap** · [watchlist](TRENDS.md#observation_queue) — a holographic-ground-state application (the Maldacena-Qi model) and an orbital-optimized spin-adapted QSCI method, both surfaced by the same probe.
 - **Gradient-free QML with a proved convergence guarantee, on real hardware** · [QML trainability](TRENDS.md#id-trend-004-qml-trainability-barren-plateaus-and-noise-robustness-theory) — quantum jump learning trains via a local trace-preserving channel (no circuit optimization or postselection), validated on a real superconducting processor ([arXiv:2612.50858](https://arxiv.org/abs/2612.50858)).
-- **A corrected 145-qubit ablation finds no significant quantum contribution** · [Quantum-advantage scrutiny](TRENDS.md#id-trend-006-quantum-advantage-skepticism-dequantization-honest-baselines-and-nisq-advantage-refutations) — classical random forests and gradient boosting beat the 145-qubit circuit on the same 18 tasks once the ablation control is fixed ([arXiv:2612.50810](https://arxiv.org/abs/2612.50810)).
-- **Dual-branch Neural Quantum States unify two sampling strategies** · [Neural Quantum States](TRENDS.md#id-trend-005-neural-quantum-states-classical-neural-network-ansätze-for-quantum-many-body-wavefunctions) — DuoNQS reaches a 14.77x per-step speedup on a 20×20 spin-liquid simulation ([arXiv:2612.49803](https://arxiv.org/abs/2612.49803)).
-- **A new neural decoder beats Tesseract and RelayBP baselines** · [Practical QEC tooling](TRENDS.md#id-trend-001-practical-qec-tooling-near-term-error-detection-and-the-path-to-ftqc) — message passing returns an estimated fault configuration, not just the final logical flip, giving feedforward the intermediate corrections it needs ([arXiv:2612.50397](https://arxiv.org/abs/2612.50397)).
 
 ## Trends
 
-🌱 0 · 📈 6 · 🚀 10 · 🌊 0 · 🏔 0 · 📉 0 · 💤 2
+🌱 0 · 📈 6 · 🚀 10 · 🌊 0 · 🏔 0 · 📉 0 · 💤 1
 
 | trend | stage | latest signal |
 |-------|-------|---------------|
@@ -30,10 +30,9 @@ Autonomous radar tracking the quantum-computing research frontier and its inters
 | [Agentic AI lab automation](TRENDS.md#id-trend-013-agentic-ai-directly-operating-quantum-hardware-and-lab-infrastructure-end-to-end) | 📈 emerging | [2026-12-30](https://arxiv.org/abs/2612.48797) |
 | [QML/QEC security](TRENDS.md#id-trend-017-qmlqec-security-adversarial-attacks-on-and-defenses-for-quantum-classical-ml-components) | 📈 emerging | [2026-12-30](https://arxiv.org/abs/2601.04413) |
 | [Quantum generative models](TRENDS.md#id-trend-003-quantum-generative-models-circuits-for-generative-and-sequential-learning) | 📈 emerging | [2026-12-24](https://arxiv.org/abs/2612.40139) |
+| [SQD extensions](TRENDS.md#id-trend-018-sample-based-quantum-diagonalization-sqd-extending-a-hybrid-sampling-diagonalization-technique-beyond-its-chemistry-origins) | 📈 emerging | [2026-12-18](https://arxiv.org/abs/2612.31330) |
 | [Quantum components for LLMs](TRENDS.md#id-trend-019-quantum-circuits-as-components-inside-classical-large-language-model-pipelines-adapters-memory-and-transformer-block-replacement) | 📈 emerging | [2026-12-15](https://arxiv.org/abs/2612.24643) |
-| [SQD extensions](TRENDS.md#id-trend-018-sample-based-quantum-diagonalization-sqd-extending-a-hybrid-sampling-diagonalization-technique-beyond-its-chemistry-origins) | 📈 emerging | [2026-12-11](https://arxiv.org/abs/2612.18880) |
 | [QML generalization theory](TRENDS.md#id-trend-007-qml-generalization-theory-bounds-phenomenology-and-the-reference-structure-requirement) | 💤 dormant | [2026-12-04](https://arxiv.org/abs/2612.06689) |
-| [Quantum transformers and attention](TRENDS.md#id-trend-016-quantum-transformers-and-attention-pqc-based-attention-mechanisms-for-sequence-and-signal-processing) | 💤 dormant | [2026-11-12](https://arxiv.org/abs/2611.15250) |
 
 ## Worth studying
 
@@ -61,4 +60,4 @@ _Unverified intake — community signals, not trend evidence._
 
 ---
 
-**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (22)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2027-01-01](reports/2027-01-01.md) · weekly: [2026-W52](reports/weekly/2026-W52.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
+**Output map:** [TRENDS.md](TRENDS.md) · [watchlist (25)](TRENDS.md#observation_queue) · [reports/](reports/) · daily: [2027-01-01](reports/2027-01-01.md) · weekly: [2026-W53](reports/weekly/2026-W53.md) · [AGENTS.md](AGENTS.md) · [SOURCES.md](SOURCES.md)
